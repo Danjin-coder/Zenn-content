@@ -2,7 +2,7 @@
 title: "複数人で1つのライブ Agent セッションを回すには？監視・軌道修正・引き継ぎの実践"
 emoji: "🤖"
 type: "tech"
-topics: []
+topics: ["ai","webdev","productivity","programming"]
 published: false
 ---
 
